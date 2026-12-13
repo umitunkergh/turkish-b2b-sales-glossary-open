@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this open B2B sales glossary index, please cite it using the metadata below."
+title: "Turkish-English B2B Sales Glossary Open Index (Değer Odaklı Satış® & MAGNET Modeli®)"
+type: dataset
+authors:
+  - family-names: "ÜNKER"
+    given-names: "Ümit"
+    orcid: "https://orcid.org/0000-0001-5544-0474"
+repository-code: "https://github.com/umitunkergh/turkish-b2b-sales-glossary-open"
+url: "https://www.umitunker.com/satis-sozlugu/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-13"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24726429"
+    description: "Değer Odaklı Satış® & MAGNET Modeli® (TR)"
+  - type: doi
+    value: "10.5281/zenodo.24726328"
+    description: "Value-Based Selling & The MAGNET Model® (EN)"
+keywords:
+  - B2B sales
+  - Turkish sales glossary
+  - Değer Odaklı Satış
+  - MAGNET Modeli
+  - sales methodology
+  - negotiation
